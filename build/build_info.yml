@@ -1,0 +1,61 @@
+cmake:
+  application:
+    configuration-dir: 'C:/zephyrproject/projects/hello_world_wemos'
+    source-dir: 'C:/zephyrproject/projects/hello_world_wemos'
+  board:
+    name: 'xiao_esp32c3'
+    path:
+     - 'C:/zephyrproject/zephyr/boards/seeed/xiao_esp32c3'
+    qualifiers: 'esp32c3'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'C:/zephyrproject/zephyr/dts/bindings'
+    files:
+     - 'C:/zephyrproject/zephyr/boards/seeed/xiao_esp32c3/xiao_esp32c3.dts'
+     - 'C:/zephyrproject/projects/hello_world_wemos/app.overlay'
+    include-dirs:
+     - 'C:/zephyrproject/modules/hal/ambiq/dts'
+     - 'C:/zephyrproject/modules/hal/atmel/include'
+     - 'C:/zephyrproject/modules/hal/bouffalolab/include'
+     - 'C:/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - 'C:/zephyrproject/modules/hal/gigadevice/include'
+     - 'C:/zephyrproject/modules/hal/microchip/include'
+     - 'C:/zephyrproject/modules/hal/microchip/dts'
+     - 'C:/zephyrproject/modules/hal/nuvoton/dts'
+     - 'C:/zephyrproject/modules/hal/nxp/dts'
+     - 'C:/zephyrproject/modules/hal/stm32/dts'
+     - 'C:/zephyrproject/modules/hal/ti/dts'
+     - 'C:/zephyrproject/zephyr/include'
+     - 'C:/zephyrproject/zephyr/include/zephyr'
+     - 'C:/zephyrproject/zephyr/dts/common'
+     - 'C:/zephyrproject/zephyr/dts/vendor'
+     - 'C:/zephyrproject/zephyr/dts/rx'
+     - 'C:/zephyrproject/zephyr/dts/x86'
+     - 'C:/zephyrproject/zephyr/dts/xtensa'
+     - 'C:/zephyrproject/zephyr/dts/sparc'
+     - 'C:/zephyrproject/zephyr/dts/riscv'
+     - 'C:/zephyrproject/zephyr/dts/posix'
+     - 'C:/zephyrproject/zephyr/dts/arm64'
+     - 'C:/zephyrproject/zephyr/dts/arm'
+     - 'C:/zephyrproject/zephyr/dts/arc'
+     - 'C:/zephyrproject/zephyr/dts'
+    user-files:
+     - 'C:/zephyrproject/projects/hello_world_wemos/app.overlay'
+  kconfig:
+    files:
+     - 'C:/zephyrproject/zephyr/boards/seeed/xiao_esp32c3/xiao_esp32c3_defconfig'
+     - 'C:/zephyrproject/projects/hello_world_wemos/prj.conf'
+    user-files:
+     - 'C:/zephyrproject/projects/hello_world_wemos/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/Users/Andres Camilo Vargas/zephyr-sdk-0.17.0'
+  zephyr:
+    version: '4.3.99'
+    zephyr-base: 'C:/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: 'C:\zephyrproject\.venv\Scripts\west build -p -b xiao_esp32c3'
+  topdir: 'C:\zephyrproject'
+  version: '1.3.0'
